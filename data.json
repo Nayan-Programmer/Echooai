@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Python Programming",
+        "content": "Learn Python basics."
+    },
+    {
+        "title": "Flask Web Development",
+        "content": "Build web apps using Flask."
+    },
+    {
+        "title": "JavaScript Essentials",
+        "content": "Understand core JS concepts."
+    },
+    {
+        "title": "AI Chatbots",
+        "content": "Learn to make chatbots with AI."
+    },
+    {
+        "title": "Tailwind CSS",
+        "content": "Style your website easily."
+    }
+]
